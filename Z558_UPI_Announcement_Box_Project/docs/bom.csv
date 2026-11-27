@@ -1,0 +1,16 @@
+Reference,Part or function,Quantity,Status from photos,Reference note,Local datasheet,Manufacturer source
+U2,SIMCom A7672S cellular module,1,Visible,Supply and module variant must match the installed part,../datasheets/SIMCom_A7672S_Product_Spec_V2020.12_mirror.pdf,https://www.simcom.com/product/A7672.html
+U3,8002A mono bridge amplifier,1,Visible,Use exact manufacturer variant and bridge speaker connection,../datasheets/IDCHIP_8002A_Datasheet.pdf,https://www.idchip.cn/uploads/soft/230808/1-230PQ02553.pdf
+U1 candidate,TP4056 single-cell charger,1,User hint only,Confirm board marking and charge-current setting before selecting,../datasheets/TP4056_TopPower_Datasheet_Rev2.3.pdf,https://www.toppwr.com/uploadfile/file/20241228/676f612b9f2dd.pdf
+P2,Protected 1-cell Li-ion pack,1,Probable,Confirm chemistry capacity and protection details,,
+P3,USB-C receptacle,1,Visible,Power input likely; D+ and D- route is unknown,,
+P1,SIM holder,1,Visible,Confirm card format and module signal mapping,../datasheets/SIMCom_A7672S_Hardware_Design_V1.00_mirror.pdf,https://www.simcom.com/technical_files-p6.html?filetype=0&pro_cat=0&pro_li=88&time=0
+J1,RF connector and antenna,1 set,Inferred,J1 looks coaxial; confirm connector type antenna band and RF network,../datasheets/SIMCom_A7672S_Hardware_Design_V1.00_mirror.pdf,https://www.simcom.com/technical_files-p6.html?filetype=0&pro_cat=0&pro_li=88&time=0
+P4,Speaker output and passive speaker,1 set,Visible connector,Speaker impedance and power rating are unknown,../datasheets/IDCHIP_8002A_Datasheet.pdf,https://www.idchip.cn/uploads/soft/230808/1-230PQ02553.pdf
+SW1-SW6,Tactile user switches,6,Visible,Functions and GPIO assignments are unknown,,
+F1,Input fuse or PTC,1,Designator visible,Exact type and current rating are unknown,,
+TVS/ZD positions,Transient and ESD protection,As fitted,Part family partly visible,Exact functions and ratings require tracing,,
+RPROG,TP4056 charge-current resistor,1 if applicable,Not read,2.4 kOhm is a datasheet example near 500 mA; not a board value,../datasheets/TP4056_TopPower_Datasheet_Rev2.3.pdf,https://www.toppwr.com/uploadfile/file/20241228/676f612b9f2dd.pdf
+8002A network,Ci Ri Rf CB and supply bypass capacitors,Several,Values not readable,Typical examples Ci 0.39 uF Ri 20 kOhm Rf 68 kOhm CB 1 uF; confirm actual values,../datasheets/IDCHIP_8002A_Datasheet.pdf,https://www.idchip.cn/uploads/soft/230808/1-230PQ02553.pdf
+System rail bypass,Modem and amplifier decoupling capacitors,TBD,Values not readable,Choose from module guidance and rail measurements,../datasheets/SIMCom_A7672S_Hardware_Design_V1.00_mirror.pdf,https://www.simcom.com/technical_files-p6.html?filetype=0&pro_cat=0&pro_li=88&time=0
+Power path,Load sharing stage if simultaneous use is required,TBD,Not identified,TP4056 alone does not provide a separate system power-path output,,
